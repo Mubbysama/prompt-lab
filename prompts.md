@@ -31,3 +31,9 @@
 **Vague**: Clean up these notes. **Result:** just listed one per sentence, did not make sense.
 **Clear:** Turn these messy notes into 3 clear sentences in plain English, keep only the facts, no extra words. **Result**: 3 readable sentences, stitched together with the right punctuation.
 **Lesson**: clear connects the ideas, vague just copies them back.
+
+
+**Prompt Test 6**
+**Vague:** Make me a study plan. **Result:** a whole day and night sketch, tips, topics per day, then asked what class and subjects I need.
+**Clear:** Make me a 1 week study plan to learn basic Python, 1 hour a day, in plain English, as a table with day, topic, and what to do. **Result:** a tailored draft, with strict rules to follow, and what I should have achieved by then.
+**Lesson:** clear gives me a plan I can follow, vague asks me a question back.
