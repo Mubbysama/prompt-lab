@@ -37,3 +37,10 @@
 **Vague:** Make me a study plan. **Result:** a whole day and night sketch, tips, topics per day, then asked what class and subjects I need.
 **Clear:** Make me a 1 week study plan to learn basic Python, 1 hour a day, in plain English, as a table with day, topic, and what to do. **Result:** a tailored draft, with strict rules to follow, and what I should have achieved by then.
 **Lesson:** clear gives me a plan I can follow, vague asks me a question back.
+
+
+
+**Prompt Test 7**
+**Vague:** Summarise this. **Result**: 2 sentences, dropped the batteries point.
+**Clear:** Summarise this text in 2 sentences in plain English, keep only the main points. **Result:** 2 sentences, kept batteries, kept the trade off.
+**Lesson**: on a short text the difference is small. Summarising shows its power on long text.
