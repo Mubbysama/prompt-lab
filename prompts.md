@@ -44,3 +44,9 @@
 **Vague:** Summarise this. **Result**: 2 sentences, dropped the batteries point.
 **Clear:** Summarise this text in 2 sentences in plain English, keep only the main points. **Result:** 2 sentences, kept batteries, kept the trade off.
 **Lesson**: on a short text the difference is small. Summarising shows its power on long text.
+
+
+**Prompt Test 8**
+**Vague**: Write a message asking my friend to pay me back. **Result:** soft, no amount or deadline, then asked how direct, rude, or demanding I wished to be.
+**Clear**: Write a short message asking my friend to pay back 5000 naira I lent him last week, in plain English, polite but firm, 2 sentences.** Result**: came according to instructions, with the amount and last week in it, would make my friend move.
+**Lesson:** vague asks me a question to finish the job, clear finishes the job and only offers tweaks.
