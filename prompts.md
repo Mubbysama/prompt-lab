@@ -8,3 +8,9 @@
 **Vague**: Write about cats. Result: lots of info plus an image, but I did not ask for that.
 **Clear**: 3 simple sentences about why cats sleep a lot, for a 10 year old, plain English. Result: precise and simple, just what I asked.
 **Lesson**: clear gives me control.
+
+
+**Prompt Test 2**
+**Vague:** Write a birthday message for my friend. Result: long and generic, with things I did not ask for.
+**Clear:** Write a short birthday message for my friend who loves football, in plain English, 2 sentences, funny but kind. **Result:** stayed in football terms, just 2 sentences.
+**Lesson:** limits give me control.
