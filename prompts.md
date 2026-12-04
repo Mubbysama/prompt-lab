@@ -18,10 +18,16 @@
 
 **Prompt Test 3**
 **Vague:** Explain how rain forms.** Result:** same facts as clear, but no format.
-**Clear:** Explain how rain forms in plain English, for a 10 year old, in 3 bullet points, each 1 sentence. Result: same facts, followed the format line by line.
+**Clear:** Explain how rain forms in plain English, for a 10 year old, in 3 bullet points, each 1 sentence. **Result:** same facts, followed the format line by line.
 **Lesson:** when the facts are easy, format is the win.
 
 **Prompt Test 4**
 **Vague: **Write an email to my teacher asking for more time. **Result:** same tone, used "thanks for your patience".
-**Clear:** Write a polite email to my teacher asking for 2 more days to submit my assignment, in plain English, short, with a subject line, a greeting, one reason, and a polite closing. Result: same tone, but calmer, used "Thanks for your kindness".
+**Clear:** Write a polite email to my teacher asking for 2 more days to submit my assignment, in plain English, short, with a subject line, a greeting, one reason, and a polite closing. **Result:** same tone, but calmer, used "Thanks for your kindness".
 **Lesson:** one word can change how the reader feels.
+
+
+**Prompt Test 5**
+**Vague**: Clean up these notes. **Result:** just listed one per sentence, did not make sense.
+**Clear:** Turn these messy notes into 3 clear sentences in plain English, keep only the facts, no extra words. **Result**: 3 readable sentences, stitched together with the right punctuation.
+**Lesson**: clear connects the ideas, vague just copies them back.
